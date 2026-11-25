@@ -1,17 +1,17 @@
 # Local release check
 
-November 25, 2026. The project remains local and unpublished.
+November 25, 2026. The app runs locally. This report records the local check completed before private GitHub sync.
 
-## Working home
+## Working home during the local check
 
-The active code is now in a personal Git checkout outside OneDrive, on branch `codex/prepare-public-release`. The existing Research and Projects entry points to it. The preceding working copy is retained as an archive, and its pre-edit source hashes/snapshot stay in ignored local QA. Protected originals were not moved or copied into the repository.
+The active code is now in a personal Git checkout outside OneDrive, on branch `codex/prepare-public-release`. The Project Hub uses this checkout as its Research and Projects route. The preceding working copy is retained as an archive, and its pre-edit source hashes/snapshot stay in ignored local QA. Protected originals were not moved or copied into the repository.
 
 ## Git and source checks
 
 - The checker accepts both a `.git` directory and a `.git` metadata file. It reports configured-remote presence from local metadata, without printing URLs or contacting a remote. Publication remains unverified by that check.
 - Indexed entries must belong to the checked regular source files. Force-tracked QA/model artifacts are rejected even when their folders are excluded from the source scan.
 - Four new Git regression tests were added separately. All 66 preceding tests are unchanged; all **70 tests pass**.
-- `.gitattributes` preserves file bytes, including frozen evidence, when cloning. The final local commit/index and a local clone were checked against the source hashes. No app remote is configured and no app push was made.
+- `.gitattributes` preserves file bytes, including frozen evidence, when cloning. The final local commit/index and a local clone were checked against the source hashes. At the time of the local check, there was no app remote and no push had been made.
 - License, citation metadata, third-party notices, registered synthetic PDFs/page images and existing walkthrough images pass the source checks.
 
 ## Current-machine runtime check
@@ -32,4 +32,4 @@ These are bounded synthetic development/release checks. They do not establish in
 
 Existing frozen case packets, reference manifests, baseline modules, test files, analysis/review modules, PDFs/images and historical reports remain byte-identical to the preceding working copy. Only the checker and current navigation/setup notes were edited; the four new Git tests, byte-preserving Git attributes, this report and source map were added separately. Exact changed-file and archive inventories remain in owner-only QA.
 
-The source-only Git commit excludes original documents, credentials, QA archives, environments, executables, runtime/model weights and logs. Temporary local check processes were stopped afterward. The README and citation still describe an unreleased version. Creating a GitHub repository, configuring a remote, publishing code and adding real release URLs/dates require a separate release instruction.
+The source-only Git commit excludes original documents, credentials, QA archives, environments, executables, runtime/model weights and logs. Temporary local check processes were stopped afterward. The README and citation still describe an unreleased version. After reviewing the local checks, Teresa authorized private sync of the reviewed source and synthetic example files through [Resume Experience Analyzer](https://github.com/tristowww/resume-experience-analyzer) on `main`. Public release, hosting and release metadata remain separate decisions.

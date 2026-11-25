@@ -2,7 +2,7 @@
 
 I wanted to make it easier to see which parts of a resume support a job requirement. This demo pulls out the listed roles and dates, shows how the experience estimate was calculated, and leaves unclear details open for review. An optional local model takes a second look at the task evidence, with the source wording beside its suggestions.
 
-All resumes, employers, schools and accomplishment figures are made up. This edition is local and unpublished. It uses no API keys or cloud inference.
+All resumes, employers, schools and accomplishment figures are made up. The app runs locally without API keys or cloud inference. This private GitHub repository syncs the reviewed working files between computers.
 
 ![An invented resume beside its source evidence and explanation](docs/images/wording-not-r-authored-notes.jpg)
 
