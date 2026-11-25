@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "screenshots": [
+    {
+      "filename": "walkthrough-evidence.jpg",
+      "sha256": "d41afaf7b4c07928fdbf6d022026b269df760024b1a28c88a7658218038758d8",
+      "origin": "Actual local browser screenshot of registered fictional resume and real local AI evidence review; November 15, 2026."
+    },
+    {
+      "filename": "walkthrough-unclear.jpg",
+      "sha256": "fd11d2b000cffb3d094a6433cf34906aae9e352da795f00084ff800962dcfdfc",
+      "origin": "Actual local browser screenshot of registered fictional resume and real local AI evidence review; November 15, 2026."
+    },
+    {
+      "filename": "wording-fix-not-r.jpg",
+      "sha256": "88890441c269361d354372034025ebf696555fac84047e497489fb057ae98974",
+      "source": "Actual local browser review of a newly authored fictional resume, November 15, 2026. No original or frozen-test resume used."
+    },
+    {
+      "filename": "wording-fix-questionnaire.jpg",
+      "sha256": "ca665e05d8da0bf78fd0a653fe2d7690d3ab3e9359edd09fdf8dad87f3044b4e",
+      "source": "Actual local browser review of a newly authored fictional resume, November 15, 2026. No original or frozen-test resume used."
+    },
+    {
+      "filename": "wording-not-r-authored-notes.jpg",
+      "sha256": "0571508efffafe2fb2c85ba7835ace8337c4235555f83585c64026b26679111b",
+      "origin": "Fresh local screenshot of a synthetic demo, the authored note and an actual offline model review; earlier screenshot files preserved."
+    },
+    {
+      "filename": "wording-questionnaire-authored-notes.jpg",
+      "sha256": "3f9a0c9f7955317b4e7f71104be7b0f93fa3ab22bb00a9b55085c6fcd3d15c4a",
+      "origin": "Fresh local screenshot of a synthetic demo, the authored note and an actual offline model review; earlier screenshot files preserved."
+    }
+  ]
+}

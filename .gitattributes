@@ -1,0 +1,2 @@
+# Retain the exact bytes used by frozen evidence and asset manifests.
+* -text

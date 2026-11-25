@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "purpose": "Two new local browser examples, separate from the frozen evaluation packets.",
+  "examples": [
+    {
+      "id": "demo-not-r-riley-quinn",
+      "synthetic": true,
+      "as_of_date": "2026-11-01",
+      "display_style": "modern",
+      "authored_from": "Wholly invented for this local demonstration. All people, employers, schools, projects and accomplishment figures are fictional; no original resume, frozen test text or employer data used.",
+      "resume_text": "Riley Quinn\nResearch Data Analyst\nAnn Arbor, MI | riley.quinn@example.invalid\n\nSUMMARY\nResearch analyst with nearly five years of experience preparing datasets and recurring reports. Builds repeatable checks and works with researchers to explain what changed between study waves. Keeps analysis decisions close to the results so someone else can follow the work.\n\nSKILLS\nSQL | Python (pandas, matplotlib) | Data validation | Descriptive statistics | Research reporting | Git\n\nWORK EXPERIENCE\nResearch Data Analyst, Cairnvale Insights Studio\nJan 2022 - Present\n- Used SQL and Python, not R, to analyze survey responses and prepare quarterly reports.\n- Checked repeated IDs, response routing and incomplete records before combining exports from eight study waves.\n- Built a repeatable table-checking workflow that reduced routine preparation from three working days to two.\n- Documented coding decisions and explained changes in response patterns during project reviews.\n- Compared draft charts with the underlying tables and flagged small groups that needed a more cautious interpretation.\n- Wrote a handoff guide so another analyst could reproduce each reporting cycle and inspect exceptions.\n\nEDUCATION\nBS, Psychology | Wrenhaven College\nCompleted May 2021 | Research methods, statistics and measurement\n\nPROJECTS\nResponse Quality Notebook | Python, SQL\nCreated an independent practice notebook with invented records, validation checks and a short explanation of how exclusions affect the results.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports."
+    },
+    {
+      "id": "demo-questionnaire-casey-park",
+      "synthetic": true,
+      "as_of_date": "2026-11-01",
+      "display_style": "classic",
+      "authored_from": "Wholly invented for this local demonstration. All people, employers, schools, projects and accomplishment figures are fictional; no original resume, frozen test text or employer data used.",
+      "resume_text": "Casey Park\nResearch & Measurement Analyst\nProvidence, RI | casey.park@example.invalid\n\nPROFILE\nResearch analyst who prepares questionnaire datasets, checks response patterns and helps teams interpret results. Enjoys making recurring analysis easier to follow, from a documented codebook to a clear table of findings.\n\nTECHNICAL SKILLS\nSQL | Python (pandas, NumPy) | Questionnaire data | Descriptive statistics | Data visualization | Git\n\nWORK EXPERIENCE\nResearch & Measurement Analyst, Ashgrove Methods Collective\nFeb 2023 - Present\n- Queried questionnaire response tables with SQL and used Python to summarize item-level distributions.\n- Reconciled response codes across six collection rounds and recorded decisions about incomplete records.\n- Prepared comparison tables with group sizes and notes on changes to item wording.\n- Added repeatable checks for inconsistent labels and duplicate records before each reporting cycle.\n- Reviewed unexpected patterns with the project researcher and separated data issues from questions needing more evidence.\n- Created a worked example and codebook that helped a colleague rerun the quarterly summaries.\n\nEDUCATION\nBA, Psychology | Aldercrest College\nCompleted May 2022 | Statistics, research methods and psychological measurement\n\nSELECTED PROJECTS\nItem Response Explorer | Python, SQL\nBuilt a practice workflow using invented questionnaire records to compare item distributions and document the effects of different missing-data choices.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports."
+    }
+  ]
+}

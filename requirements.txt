@@ -1,0 +1,2 @@
+# Python3.11+. PDF parsing; model HTTP calls use the standard library.
+pypdf==6.21.4

@@ -1,0 +1,185 @@
+{
+  "project_license": "MIT",
+  "copyright_holder": "Teresa Ristow",
+  "copyright_year": 2026,
+  "adopted_on": "2026-11-16",
+  "formal_citation_requested": true,
+  "formal_citation_is_additional_MIT_condition": false,
+  "scope": "Project contributions; third-party components retain their own terms. Source-only, local and unpublished.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "role": "project-license",
+      "sha256": "fdc76f89f54640cceff6ae9c94cb307bff4e2c47eedfa6b88a0029d4ed6376b1",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "CITATION.cff",
+      "role": "citation-metadata",
+      "sha256": "a375c055d3c8771ed31077d572a4723bf360b40d26c943fed483536e2b5181a9",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "role": "third-party-index",
+      "sha256": "548ac4f74b86ace839a2851b6377c2e89dcd419167a03de4313e73de75edb6c5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/charset-normalizer-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/llama.cpp-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/LLVM-OpenMP-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "fdad1758a9e1f9d5a81e18879b3406772115edc92c24bfa36b70c654f325e8e4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/Pillow-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "09d035982932aa7d5055ac176b5f5db021a15e95fd4144c9374fc1cbea50c992",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdf-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/abseil.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "f54fff0b905df5b3464527c652a30e903b172d6dcab4d89b5e6f105d5e4a4603",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/agg23.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/Apache-2.0.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/ATTRIBUTION.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "868643c751ae639029b8d9a8078f0246ef11b09fc9078138b1101fe59f2ffd80",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/BSD-3-Clause.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "ad9a9e823df025f42389c1812eae28019f657d1ed7b3a4ebfd5010b0736a0da4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/fast_float.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "bf1b57355feca8fce77ee95f48002f8d4789fb71b30ec7599c06cda4901fbb2b",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/freetype.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8",
+      "encoding": "iso-8859-1"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/icu.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "93679f4389d53b6835d89843f251844fb9bc455b35bab036d3c8e7abe497a47a",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/lcms.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "7312b68c5b25e9bf2b828706fb4e29588f22705112f411fd42e1f7d84c3d139a",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/libjpeg_turbo.ijg",
+      "role": "upstream-license-or-notice",
+      "sha256": "db16a04128171879c60708d171b88d97345a2dd20f9bfc173680a4497c73f704",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/libjpeg_turbo.md",
+      "role": "upstream-license-or-notice",
+      "sha256": "be2b2b5ab168bce87bc3e31f2a5c5adba4b7f6e9e51d618e958d1d46972ebd95",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/libopenjpeg.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/libpng.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "452390433ba0f88aa3e2b122c647741b72a0c117cd6ed7a329b49785aecb5511",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/libtiff.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "92b72ba97e6c2749c2a94bc0ef646b47080217f1e772a482b33cf5a5f98a6506",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/llvm-libc.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "3b6226c32e168c83b891d8d6f0d3c29c2116dc3ef93dc93c307b54f279ecf383",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/pdfium-binaries.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "8854f4388f1ca13b3ad9baa42e95f5546b4c0b17109c159256d3eca7be39b09b",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/pdfium.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "961eacd9633fff6d051db7208b755e9210e30efac7adec3e6a6d52798f0ccf0e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/simdutf.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "c172a0ba936ff31230febb5dad869e25cb7c1a07480c7a381be8cf011bb52719",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/pypdfium2/zlib.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "33fd641c9f3b0e0be64bc78fea9e94807674cdd70c48477599226cb8956565fe",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/Qwen2.5-1.5B-GGUF-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "third_party_licenses/reportlab-LICENSE.txt",
+      "role": "upstream-license-or-notice",
+      "sha256": "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138",
+      "encoding": "utf-8"
+    }
+  ]
+}

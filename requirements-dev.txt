@@ -1,0 +1,4 @@
+# Needed only to regenerate the invented sample PDFs.
+reportlab==4.4.9
+# Needed only to render the allowlisted PDFs into local preview images.
+pypdfium2==5.13.0

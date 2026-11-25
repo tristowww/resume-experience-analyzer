@@ -1,0 +1,4 @@
+pypdfium2 5.13.0
+SPDX-FileCopyrightText: 2026 geisserml <geisserml@gmail.com>
+SPDX-License-Identifier: Apache-2.0 OR BSD-3-Clause
+Copied from installed package source headers. Underlying PDFium and its bundled components retain the separate notices alongside this file.

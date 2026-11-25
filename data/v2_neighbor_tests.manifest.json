@@ -1,0 +1,8 @@
+{
+  "revision": "evidence-v2",
+  "frozen_at_utc": "2026-11-15T18:34:01.419785+00:00",
+  "expected_before_execution": true,
+  "cases_sha256": "475df0cc511236bf1c8ae1656079c52d909cf2691bf146091a28ee4b5086a7ff",
+  "cases": 14,
+  "scope": "Expectations frozen before v2 code changes and inference. Development checks informed by known failures, not an independent benchmark."
+}

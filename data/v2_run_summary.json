@@ -1,0 +1,52 @@
+{
+  "started_at_utc": "2026-11-15T18:40:11.651340+00:00",
+  "revision": "evidence-v2",
+  "code_sha256": {
+    "analysis.py": "98d4a3507f0dd8a90faf5c0b93f521c450ddfaf287a2e3aa3aaa17e5c26017fc",
+    "ai_evidence.py": "8f75de71ecb4308fc1e0ec88e9ee0839ad3adca6a2b90ea882c48a8985c4bbd4",
+    "local_ai.py": "0c68b325ad73e30e621248501436210d55781df0a7ce901b0e2105fcf74e76de",
+    "synthetic_only.py": "6041aedeceef5ef6844a8375c98439dd932307d39d18fab83aa1bbc7ecb8ec85"
+  },
+  "actual_local_inference": true,
+  "scope": "Authored development comparison, not independent or blind. Same local model and document calculation.",
+  "v1_first_run_sha256": "a90475723c0199b2a45216cf7a385a7db102e364c9bf6e3c40c2a6a15c8ee224",
+  "packet_sha256": {
+    "fresh_synthetic_tests": "6fe242980ab70ebcc5b2b016fe6b9f670818469371d2bf79ab679f6a51bb3ea8",
+    "v2_neighbor_tests": "475df0cc511236bf1c8ae1656079c52d909cf2691bf146091a28ee4b5086a7ff"
+  },
+  "completed_at_utc": "2026-11-15T18:42:33.377461+00:00",
+  "summary": {
+    "frozen-v1": {
+      "cases": 12,
+      "label_matches": 12,
+      "errors": 0,
+      "model_calls": 14,
+      "totals_unchanged": true
+    },
+    "v2-neighbors": {
+      "cases": 14,
+      "label_matches": 14,
+      "errors": 0,
+      "model_calls": 14,
+      "totals_unchanged": true
+    },
+    "existing-examples": {
+      "cases": 10,
+      "label_matches": 10,
+      "errors": 0,
+      "model_calls": 15,
+      "totals_unchanged": true
+    }
+  },
+  "receipt_filename": "run-20261115T184011647392Z.json",
+  "receipt_sha256": "2e12fcab13aee56a78148bfe094f520d54f7e2b7f88c6efd317bec718dca6540",
+  "automated_tests_passed": 64,
+  "preservation": {
+    "v1_candidate_files_unchanged": 67,
+    "v1_first_receipt_unchanged": true,
+    "original_baseline_files_unchanged": 15,
+    "original_current_tree_unchanged": 22,
+    "v2_pdf_and_preview_files_unchanged": true,
+    "app_git_initialized": false
+  }
+}

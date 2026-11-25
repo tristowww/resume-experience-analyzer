@@ -1,0 +1,12 @@
+# Citation metadata for the local, unpublished project.
+# Add the actual repository URL and release date when a release exists.
+cff-version: "1.2.0"
+message: "If you use or build on this project, please cite it using the information below."
+type: "software"
+title: "Resume Experience Analyzer"
+version: "evidence-v2"
+authors:
+  - family-names: "Ristow"
+    given-names: "Teresa"
+abstract: "A synthetic resume-analysis demo with calendar-month calculations, source evidence, and an optional local-model review."
+license: "MIT"

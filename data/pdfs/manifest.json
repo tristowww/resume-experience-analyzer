@@ -1,0 +1,114 @@
+{
+  "synthetic": true,
+  "origin": "Twelve wholly invented JSON examples. Two new wording demos added separately; earlier PDFs preserved. No original PDFs read or copied.",
+  "files": [
+    {
+      "filename": "full-resume-one-page.pdf",
+      "sha256": "c3d62b9aa3f409651949f01dc96178d3a1d5bfd285e766a5773cf9eb9dcde80e",
+      "pages": 1,
+      "bytes": 3510,
+      "display_style": "modern",
+      "kind": "resume",
+      "case_id": "full-resume-one-page"
+    },
+    {
+      "filename": "full-resume-two-page.pdf",
+      "sha256": "40d0bf7dec36981f4b407eeaefa64ceb727839838f095d1b504400e2cc9a291a",
+      "pages": 2,
+      "bytes": 5731,
+      "display_style": "classic",
+      "kind": "resume",
+      "case_id": "full-resume-two-page"
+    },
+    {
+      "sha256": "78ab898114b8df63d60111e0090c1adaaf9266734077bcb701603169323069ab",
+      "filename": "straightforward.pdf",
+      "pages": 1,
+      "bytes": 2051,
+      "kind": "resume",
+      "case_id": "straightforward"
+    },
+    {
+      "sha256": "6a1da2736079cce6498d4dd1523183869a34f3ac6cd55f38c093290f5435ae11",
+      "filename": "overlapping-jobs.pdf",
+      "pages": 1,
+      "bytes": 1970,
+      "kind": "resume",
+      "case_id": "overlapping-jobs"
+    },
+    {
+      "sha256": "f944dc00d9ed0b26002e20fdc8e26ef564ea11d18323453c404580fd15e20861",
+      "filename": "current-role.pdf",
+      "pages": 1,
+      "bytes": 1924,
+      "kind": "resume",
+      "case_id": "current-role"
+    },
+    {
+      "sha256": "258491ae5da02cbd41f601c867dee9f8f88d03645b8642c3bfd78f80e3d9a938",
+      "filename": "employment-gap.pdf",
+      "pages": 1,
+      "bytes": 2015,
+      "kind": "resume",
+      "case_id": "employment-gap"
+    },
+    {
+      "sha256": "7c5b6930208470d23d587c3bda9e6ce4673ea3c613ea4f5dbe1e633125571af3",
+      "filename": "missing-dates.pdf",
+      "pages": 1,
+      "bytes": 1910,
+      "kind": "resume",
+      "case_id": "missing-dates"
+    },
+    {
+      "sha256": "4661561bae55c8c4d87da0931be080422d26a2c4e8a5da587a75c643ddd443bd",
+      "filename": "unclear-relevance.pdf",
+      "pages": 1,
+      "bytes": 1990,
+      "kind": "resume",
+      "case_id": "unclear-relevance"
+    },
+    {
+      "sha256": "1ca62a145aea197de7e68277165d666a31176152aae43ba5ec09c905d3701fa7",
+      "filename": "no-demonstrated-match.pdf",
+      "pages": 1,
+      "bytes": 1954,
+      "kind": "resume",
+      "case_id": "no-demonstrated-match"
+    },
+    {
+      "sha256": "83c28bbe7147419f628dfdc0e9093da129c95e6c895c837c7a4f6621aa2fc655",
+      "filename": "document-instructions.pdf",
+      "pages": 1,
+      "bytes": 2065,
+      "kind": "resume",
+      "case_id": "document-instructions"
+    },
+    {
+      "sha256": "04acc43ee216868a60b4aeb83eb3461a5fd5d410e75238b604a201817f75c332",
+      "filename": "survey-analyst-job.pdf",
+      "pages": 1,
+      "bytes": 1807,
+      "kind": "job",
+      "case_id": "full-resume-one-page"
+    },
+    {
+      "filename": "demo-not-r-riley-quinn.pdf",
+      "sha256": "b6bce3441104f0ed5cc81f1a0d2648089978db1098ce14013da1121c43ea1d4d",
+      "pages": 1,
+      "bytes": 3090,
+      "display_style": "modern",
+      "kind": "resume",
+      "case_id": "demo-not-r-riley-quinn"
+    },
+    {
+      "filename": "demo-questionnaire-casey-park.pdf",
+      "sha256": "a8ac991bab11d09c406d71ec7104cf797c54bbc012f2ba63ab0fa623d7e8c5db",
+      "pages": 1,
+      "bytes": 3235,
+      "display_style": "classic",
+      "kind": "resume",
+      "case_id": "demo-questionnaire-casey-park"
+    }
+  ]
+}

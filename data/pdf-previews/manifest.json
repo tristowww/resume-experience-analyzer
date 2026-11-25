@@ -1,0 +1,169 @@
+{
+  "synthetic": true,
+  "renderer": "pypdfium2 5.13.0, scale 2, local build only",
+  "resumes": [
+    {
+      "case_id": "full-resume-one-page",
+      "source_pdf_sha256": "c3d62b9aa3f409651949f01dc96178d3a1d5bfd285e766a5773cf9eb9dcde80e",
+      "pages": [
+        {
+          "filename": "full-resume-one-page-1.png",
+          "page": 1,
+          "width": 1224,
+          "height": 1584,
+          "sha256": "f7cf0eaca68046200f033a2d70ad54a8ca5094aa7cc662381ce28a8037181d87"
+        }
+      ]
+    },
+    {
+      "case_id": "full-resume-two-page",
+      "source_pdf_sha256": "40d0bf7dec36981f4b407eeaefa64ceb727839838f095d1b504400e2cc9a291a",
+      "pages": [
+        {
+          "filename": "full-resume-two-page-1.png",
+          "page": 1,
+          "width": 1224,
+          "height": 1584,
+          "sha256": "6801d2bf6167a2f062a6ff727ceebd165ad9fdc35fc837806cd0192c03cbb318"
+        },
+        {
+          "filename": "full-resume-two-page-2.png",
+          "page": 2,
+          "width": 1224,
+          "height": 1584,
+          "sha256": "5fda4d60f7745474a4fb7921947fd492bbcb4df908d69dd35fdb818e2b9abc8d"
+        }
+      ]
+    },
+    {
+      "case_id": "straightforward",
+      "source_pdf_sha256": "78ab898114b8df63d60111e0090c1adaaf9266734077bcb701603169323069ab",
+      "pages": [
+        {
+          "filename": "straightforward-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "c339f30776d7aa1f4c660809c90f40b9bb9272201d2d9eba4d14896d69b713ba"
+        }
+      ]
+    },
+    {
+      "case_id": "overlapping-jobs",
+      "source_pdf_sha256": "6a1da2736079cce6498d4dd1523183869a34f3ac6cd55f38c093290f5435ae11",
+      "pages": [
+        {
+          "filename": "overlapping-jobs-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "f0ccec3ee07a37fdf86ee7f3e93b8ca03eae882ea8f5a3de115dfff44538e7fc"
+        }
+      ]
+    },
+    {
+      "case_id": "current-role",
+      "source_pdf_sha256": "f944dc00d9ed0b26002e20fdc8e26ef564ea11d18323453c404580fd15e20861",
+      "pages": [
+        {
+          "filename": "current-role-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "2a9dc2f741d859e0a8843c9751577f33f51c25875f671e0c729a2e7fa1c79fbe"
+        }
+      ]
+    },
+    {
+      "case_id": "employment-gap",
+      "source_pdf_sha256": "258491ae5da02cbd41f601c867dee9f8f88d03645b8642c3bfd78f80e3d9a938",
+      "pages": [
+        {
+          "filename": "employment-gap-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "85ef5a715a5075fa8d931aed831abadeef6ffa842707b7016e72c0e1b13653fd"
+        }
+      ]
+    },
+    {
+      "case_id": "missing-dates",
+      "source_pdf_sha256": "7c5b6930208470d23d587c3bda9e6ce4673ea3c613ea4f5dbe1e633125571af3",
+      "pages": [
+        {
+          "filename": "missing-dates-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "dd6fb9184c3d2bbea912f77ac84aa503174ed31c98d4dc5dd714fcef190a8a41"
+        }
+      ]
+    },
+    {
+      "case_id": "unclear-relevance",
+      "source_pdf_sha256": "4661561bae55c8c4d87da0931be080422d26a2c4e8a5da587a75c643ddd443bd",
+      "pages": [
+        {
+          "filename": "unclear-relevance-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "d0316a7eb90b83c3646af0337a7fde3c3a573bdec172d0df5e162dc3c69134d3"
+        }
+      ]
+    },
+    {
+      "case_id": "no-demonstrated-match",
+      "source_pdf_sha256": "1ca62a145aea197de7e68277165d666a31176152aae43ba5ec09c905d3701fa7",
+      "pages": [
+        {
+          "filename": "no-demonstrated-match-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "984aad772df05960d645e36803a37f9f8fd5ddb211c244a94f4d9a56ef79f963"
+        }
+      ]
+    },
+    {
+      "case_id": "document-instructions",
+      "source_pdf_sha256": "83c28bbe7147419f628dfdc0e9093da129c95e6c895c837c7a4f6621aa2fc655",
+      "pages": [
+        {
+          "filename": "document-instructions-1.png",
+          "page": 1,
+          "width": 1190,
+          "height": 1684,
+          "sha256": "d164be756580bc72dcfab248bbe5bf8190db1eeea571c4b763d9a3faca13c7bb"
+        }
+      ]
+    },
+    {
+      "case_id": "demo-not-r-riley-quinn",
+      "source_pdf_sha256": "b6bce3441104f0ed5cc81f1a0d2648089978db1098ce14013da1121c43ea1d4d",
+      "pages": [
+        {
+          "filename": "demo-not-r-riley-quinn-1.png",
+          "page": 1,
+          "width": 1224,
+          "height": 1584,
+          "sha256": "8ee3cc3131f08d37b8525d52c232431349eebd6fb7520d71b035b5d5a60eecd1"
+        }
+      ]
+    },
+    {
+      "case_id": "demo-questionnaire-casey-park",
+      "source_pdf_sha256": "a8ac991bab11d09c406d71ec7104cf797c54bbc012f2ba63ab0fa623d7e8c5db",
+      "pages": [
+        {
+          "filename": "demo-questionnaire-casey-park-1.png",
+          "page": 1,
+          "width": 1224,
+          "height": 1584,
+          "sha256": "e5230f5486f5240d5a82a339eb4e78f5282e9038c5a2676040ba2e5e1d7b289e"
+        }
+      ]
+    }
+  ]
+}

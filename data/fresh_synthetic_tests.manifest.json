@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-11-15T18:02:35.615998+00:00",
+  "cases_sha256": "6fe242980ab70ebcc5b2b016fe6b9f670818469371d2bf79ab679f6a51bb3ea8",
+  "expected_before_execution": true,
+  "expected_case_count": 12,
+  "frozen_review_code": {
+    "analysis.py": "98d4a3507f0dd8a90faf5c0b93f521c450ddfaf287a2e3aa3aaa17e5c26017fc",
+    "ai_evidence.py": "f362548766ca1bc105f7a734b963ea45c64095231427ed4da62fb731c976e128",
+    "local_ai.py": "8a37d09eec83027d15522fcca9969bd3e59d70aace881acea317abd110c55bd9",
+    "synthetic_only.py": "c4740531cc25c77f8cdb7037c3bcc11b9ad1cf6659925cdc6672d812f1e951a2"
+  },
+  "scope": "Newly authored development stress cases, not an independent or blind benchmark. References written before execution. No tuning during this first run."
+}

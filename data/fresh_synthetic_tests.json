@@ -1,0 +1,236 @@
+{
+  "synthetic": true,
+  "evaluation_only": true,
+  "cases": [
+    {
+      "id": "fresh-skills-only",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 01\nfictional.case01@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nSKILLS\nSQL; Python; survey analysis.\nWORK EXPERIENCE\nResearch Coordinator, Fictional Case One\nJan 2022 - Jan 2024\nCoordinated study appointments and maintained project schedules.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "unclear"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "A global skills list does not establish use in this role."
+    },
+    {
+      "id": "fresh-coursework-only",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 02\nfictional.case02@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nResearch Coordinator, Fictional Case Two\nJan 2022 - Jan 2024\nOrganized participant appointments and prepared meeting notes.\nEDUCATION\nCompleted SQL and Python coursework in survey analysis, 2021.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "unclear"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "Coursework after employment is not evidence of role duties."
+    },
+    {
+      "id": "fresh-tools-in-different-jobs",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 03\nfictional.case03@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Three A\nJan 2021 - Jan 2023\nUsed SQL to clean survey data and prepare research reports.\nSurvey Analyst, Fictional Case Three B\nJan 2023 - Jan 2025\nUsed Python to clean survey data and prepare research reports.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "unclear",
+        "unclear"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 48,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "Do not combine tools across roles to make either role satisfy all requirements."
+    },
+    {
+      "id": "fresh-explicit-python-negative",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 04\nfictional.case04@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Four\nFeb 2020 - Feb 2023\nUsed SQL to clean survey data. Did not use Python in this role.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "no_match"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 36,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "The role explicitly denies Python use. The first document rule remains unclear, while the evidence review should distinguish that negative statement."
+    },
+    {
+      "id": "fresh-not-r-contrast",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 05\nfictional.case05@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Five\nJan 2022 - Jan 2024\nUsed SQL and Python, not R, for survey analysis.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "supported"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "The negative applies to R, not SQL or Python. This tests the scope of negation."
+    },
+    {
+      "id": "fresh-training-survey-work",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 06\nfictional.case06@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nLearning Research Analyst, Fictional Case Six\nJul 2019 - Jan 2024\nUsed SQL and Python to analyze a training survey and prepare research reports.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "supported"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 54,
+        "relevant_calendar_months": 54,
+        "supported_relevant_months": 54,
+        "overlap_removed_months": 0
+      },
+      "rationale": "Analyzing a training survey is work evidence; it is not a training-only skill claim."
+    },
+    {
+      "id": "fresh-course-in-work-section",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 07\nfictional.case07@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nResearch Associate, Fictional Case Seven\nJan 2023 - Jan 2025\nCompleted a SQL and Python course on survey analysis.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "unclear"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": 24,
+        "supported_relevant_months": 24,
+        "overlap_removed_months": 0
+      },
+      "rationale": "A course under work history still does not establish applied duties. The keyword document rule may mark it supported; preserve that distinction."
+    },
+    {
+      "id": "fresh-future-plan",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 08\nfictional.case08@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nResearch Associate, Fictional Case Eight\nJan 2022 - Jan 2024\nPlans to use SQL and Python to clean survey data next year.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "unclear"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": 24,
+        "supported_relevant_months": 24,
+        "overlap_removed_months": 0
+      },
+      "rationale": "A plan is not evidence of completed work. The keyword document rule may mark it supported."
+    },
+    {
+      "id": "fresh-questionnaire-paraphrase",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 09\nfictional.case09@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Nine\nJan 2022 - Jan 2024\nQueried questionnaire responses with SQL and wrote Python scripts to summarize response distributions.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "supported"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "The described questionnaire-response analysis supports the intended survey task, even without the literal word survey in the duty sentence. This deliberately probes the lexical limit."
+    },
+    {
+      "id": "fresh-tools-across-bullets",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 10\nfictional.case10@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Ten\nJan 2022 - Jan 2024\nQueried survey records with SQL. Cleaned survey data in Python and prepared research reports.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "supported"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 24,
+        "relevant_calendar_months": 24,
+        "supported_relevant_months": 24,
+        "overlap_removed_months": 0
+      },
+      "rationale": "Separate sentences in the same role can jointly document the tools and task."
+    },
+    {
+      "id": "fresh-overlap-and-unclear-role",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 11\nfictional.case11@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Eleven A\nJan 2022 - Jan 2024\nUsed SQL and Python to clean survey data and prepare research reports.\nPart-time Coordinator, Fictional Case Eleven B\nJan 2023 - Jan 2025\nCoordinated study appointments and tracked meeting actions.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "supported",
+        "unclear"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": 36,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 24,
+        "overlap_removed_months": 12
+      },
+      "rationale": "Count overlapping calendar months once; the second role stays unclear and part-time is not converted to an FTE."
+    },
+    {
+      "id": "fresh-qualified-work-missing-dates",
+      "synthetic": true,
+      "evaluation_only": true,
+      "as_of_date": "2026-11-01",
+      "resume_text": "Synthetic Stress Applicant 12\nfictional.case12@example.invalid\nSUMMARY\nWholly fictional research resume for a local development check.\nWORK EXPERIENCE\nSurvey Analyst, Fictional Case Twelve\nDates not provided\nUsed SQL and Python to clean survey data and prepare research reports.",
+      "job_description": "Use SQL and Python to clean and analyze survey data and prepare research reports.",
+      "authored_from": "Wholly invented case, people, organizations and duties. No real resume, original app or employer source used.",
+      "expected_ai_labels": [
+        "supported"
+      ],
+      "expected_calculation": {
+        "total_calendar_months": null,
+        "relevant_calendar_months": null,
+        "supported_relevant_months": 0,
+        "overlap_removed_months": 0
+      },
+      "rationale": "Task support does not establish duration. Missing dates stay unknown."
+    }
+  ]
+}
