@@ -33,3 +33,12 @@ These are bounded synthetic development/release checks. They do not establish in
 Existing frozen case packets, reference manifests, baseline modules, test files, analysis/review modules, PDFs/images and historical reports remain byte-identical to the preceding working copy. Only the checker and current navigation/setup notes were edited; the four new Git tests, byte-preserving Git attributes, this report and source map were added separately. Exact changed-file and archive inventories remain in owner-only QA.
 
 The source-only Git commit excludes original documents, credentials, QA archives, environments, executables, runtime/model weights and logs. Temporary local check processes were stopped afterward. The README and citation still describe an unreleased version. After reviewing the local checks, Teresa authorized private sync of the reviewed source and synthetic example files through [Resume Experience Analyzer](https://github.com/tristowww/resume-experience-analyzer) on `main`. Public release, hosting and release metadata remain separate decisions.
+
+
+## December 4, 2026: public repository authorization
+
+Teresa approved making the reviewed source and synthetic examples public on GitHub after the readiness review. The current README, project guides, citation and status metadata now describe the public research demo. The citation includes the actual repository URL and keeps the evidence-v2 version; no DOI or tagged-release date was invented.
+
+The local app, optional model and synthetic-only boundaries are unchanged. Original files, frozen packets/reference manifests, existing tests, baseline and analysis/review code, PDFs/images, historical reports and upstream license texts remain preserved. Only current presentation/status metadata and the corresponding registered metadata hashes changed. The earlier dated checks above retain their historical meaning.
+
+Visibility is changed only after the final source checks and remote commit verification. GitHub metadata readback and anonymous access checks are recorded in owner-only local QA. This approval covers public source visibility, not website hosting or real applicant data.

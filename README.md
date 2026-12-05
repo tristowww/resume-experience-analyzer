@@ -2,7 +2,7 @@
 
 I wanted to make it easier to see which parts of a resume support a job requirement. This demo pulls out the listed roles and dates, shows how the experience estimate was calculated, and leaves unclear details open for review. An optional local model takes a second look at the task evidence, with the source wording beside its suggestions.
 
-All resumes, employers, schools and accomplishment figures are made up. The app runs locally without API keys or cloud inference. This private GitHub repository syncs the reviewed working files between computers.
+All resumes, employers, schools and accomplishment figures are made up. The app runs locally without API keys or cloud inference. I’m sharing the code and invented examples so you can inspect the method, try it locally and see where the rule and AI review disagree.
 
 ![An invented resume beside its source evidence and explanation](docs/images/wording-not-r-authored-notes.jpg)
 
@@ -83,4 +83,4 @@ The [method](docs/METHOD.md), [earlier validation notes](docs/VALIDATION.md) and
 
 This cleaned project's own contributions are available under [MIT](LICENSE), copyright 2026 Teresa Ristow. Third-party components retain their own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Runtime binaries, weights, installed packages and font files are not bundled.
 
-If you use or build on this project, please cite Teresa Ristow's *Resume Experience Analyzer*, version `evidence-v2`, using [CITATION.cff](CITATION.cff). The formal citation is requested separately from MIT's required copyright/license notice. Release information and a stable URL can be added when a public release exists.
+If you use or build on this project, please cite Teresa Ristow's *Resume Experience Analyzer*, version `evidence-v2`, using [CITATION.cff](CITATION.cff). The formal citation is requested separately from MIT's required copyright/license notice. The citation includes the repository URL. Please cite the version you use.

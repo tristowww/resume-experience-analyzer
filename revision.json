@@ -2,8 +2,10 @@
   "revision": "evidence-v2",
   "parent_folder": "../resume-experience-analyzer-portfolio",
   "frozen_baseline": "baseline/fresh-test-v1",
-  "status": "Separate local revision; unpublished; MIT license adopted for project contributions.",
+  "status": "Public synthetic research demo; app runs locally; MIT license adopted for project contributions.",
   "license": "MIT",
   "license_adopted_on": "2026-11-16",
-  "citation_file": "CITATION.cff"
+  "citation_file": "CITATION.cff",
+  "repository_url": "https://github.com/tristowww/resume-experience-analyzer",
+  "public_visibility_authorized_on": "2026-12-04"
 }

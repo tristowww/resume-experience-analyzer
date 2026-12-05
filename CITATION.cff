@@ -1,10 +1,12 @@
-# Citation metadata for the local, unpublished project.
-# Add the actual repository URL and release date when a release exists.
+# Citation metadata for the public evidence-v2 research demo.
+# No tagged-release date or DOI is asserted.
 cff-version: "1.2.0"
 message: "If you use or build on this project, please cite it using the information below."
 type: "software"
 title: "Resume Experience Analyzer"
 version: "evidence-v2"
+url: "https://github.com/tristowww/resume-experience-analyzer"
+repository-code: "https://github.com/tristowww/resume-experience-analyzer"
 authors:
   - family-names: "Ristow"
     given-names: "Teresa"

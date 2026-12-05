@@ -1,6 +1,6 @@
 # Third-party components
 
-Teresa Ristow's project contributions in this cleaned source edition are licensed under MIT. The third-party components listed here retain their own licenses. This index records their notices for the current source-only project; the app remains local and unpublished.
+Teresa Ristow's project contributions in this cleaned source edition are licensed under MIT. The third-party components listed here retain their own licenses. This index records their notices for the current source-only project; the source is shared as a public research demo and the app runs locally.
 
 This source-only candidate imports or separately downloads these components; it does not bundle their Python packages, PDFium/runtime binaries, model weights or font files. Exact license copies are included here as references. If those components are redistributed, preserve their applicable notices and review the exact distributed build. This index is not a blanket clearance for an executable/installer/container distribution.
 

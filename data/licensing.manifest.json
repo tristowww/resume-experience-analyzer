@@ -5,7 +5,7 @@
   "adopted_on": "2026-11-16",
   "formal_citation_requested": true,
   "formal_citation_is_additional_MIT_condition": false,
-  "scope": "Project contributions; third-party components retain their own terms. Source-only, local and unpublished.",
+  "scope": "Project contributions; third-party components retain their own terms. Source-only public research demo; app runs locally.",
   "files": [
     {
       "path": "LICENSE",
@@ -16,13 +16,13 @@
     {
       "path": "CITATION.cff",
       "role": "citation-metadata",
-      "sha256": "a375c055d3c8771ed31077d572a4723bf360b40d26c943fed483536e2b5181a9",
+      "sha256": "a06d6b2021f8a4dac403c4679847b6284226192d5c907ecf7a67bbdae59cb02f",
       "encoding": "utf-8"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "role": "third-party-index",
-      "sha256": "548ac4f74b86ace839a2851b6377c2e89dcd419167a03de4313e73de75edb6c5",
+      "sha256": "9283fa3731cf74aa273e7ec4b4a1876ced592de37e17e3d7bfcfe3d9880e7efc",
       "encoding": "utf-8"
     },
     {

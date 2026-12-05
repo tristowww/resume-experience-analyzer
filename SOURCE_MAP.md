@@ -4,8 +4,8 @@ This is the synthetic-only, evidence-v2 Resume Experience Analyzer. The reposito
 
 | Source | Role and boundary |
 | --- | --- |
-| [README](README.md), [revision metadata](revision.json) | Current purpose, setup and version; no public release is claimed. |
-| [Current release check](docs/RELEASE_CHECK.md) | Verified local Git, runtime and preservation checks, plus the current private sync decision. |
+| [README](README.md), [revision metadata](revision.json) | Current purpose, setup and evidence-v2 version of the public research demo. |
+| [Current release check](docs/RELEASE_CHECK.md) | Verified local Git, runtime and preservation checks, plus the dated public-visibility authorization. |
 | [Synthetic browser inputs](data/synthetic_cases.json), [fuller examples](data/synthetic_portfolio_examples.json), [wording demos](data/wording_demo_examples.json) | Authored fictional documents. Only registered synthetic PDFs/text may enter PDF and AI routes. |
 | [Frozen first-run packet](data/fresh_synthetic_tests.json), [its manifest](data/fresh_synthetic_tests.manifest.json) | Evaluation-only inputs and references; keep byte-unchanged. |
 | [V2 neighboring cases](data/v2_neighbor_tests.json), [their manifest](data/v2_neighbor_tests.manifest.json) | Separately frozen authored development checks; expectations do not enter model requests. |

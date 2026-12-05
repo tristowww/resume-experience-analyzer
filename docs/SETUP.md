@@ -88,4 +88,4 @@ Generators write PDFs and manifests. To preserve the reviewed files, use a separ
 | `docs/WORDING_DEMOS.md`, `docs/images/` | The two wording demonstrations and preserved walkthrough images |
 | `.local/`, `qa/` | Ignored assets, model logs and local check receipts |
 
-Historical reports describe the version and licensing status at the time they were written. The current edition is MIT-licensed and unpublished; [LICENSE-STATUS.md](../LICENSE-STATUS.md) owns that current status. None of the setup/build commands publishes a repository or website.
+Historical reports describe the version and licensing status at the time they were written. The current source edition is an MIT-licensed public research demo; [LICENSE-STATUS.md](../LICENSE-STATUS.md) owns that current status. None of the setup/build commands publishes a repository or website.
